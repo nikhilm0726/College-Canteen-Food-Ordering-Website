@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KHANA KHAZANA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>KHANA KHAZANA</h1>
+    <p>Pick your snacks and check your bill before you reach the counter.</p>
+  </header>
+
+  <main>
+    <section id="menu">
+      <h2>Today’s Menu</h2>
+
+      <div class="food-list">
+
+        <div class="food-card">
+          <img src="samosa.svg" alt="Samosa">
+          <h3>Samosa (2 pcs)</h3>
+          <p class="price">₹30</p>
+          <button onclick="addToCart('Samosa (2 pcs)', 30)">Add to Cart</button>
+        </div>
+
+        <div class="food-card">
+          <img src="burger.svg" alt="Veg Burger">
+          <h3>Veg Burger</h3>
+          <p class="price">₹60</p>
+          <button onclick="addToCart('Veg Burger', 60)">Add to Cart</button>
+        </div>
+
+        <div class="food-card">
+          <img src="images/dosa.svg" alt="Masala Dosa">
+          <h3>Masala Dosa</h3>
+          <p class="price">₹70</p>
+          <button onclick="addToCart('Masala Dosa', 70)">Add to Cart</button>
+        </div>
+
+        <div class="food-card">
+          <img src="images/chole-bhature.svg" alt="Chole Bhature">
+          <h3>Chole Bhature</h3>
+          <p class="price">₹80</p>
+          <button onclick="addToCart('Chole Bhature', 80)">Add to Cart</button>
+        </div>
+
+        <div class="food-card">
+          <img src="images/sandwich.svg" alt="Paneer Sandwich">
+          <h3>Paneer Sandwich</h3>
+          <p class="price">₹65</p>
+          <button onclick="addToCart('Paneer Sandwich', 65)">Add to Cart</button>
+        </div>
+
+        <div class="food-card">
+          <img src="https://www.vecteezy.com/free-photos/cold-coffee" alt="Cold Coffee">
+          <h3>Cold Coffee</h3>
+          <p class="price">₹50</p>
+          <button onclick="addToCart('Cold Coffee', 50)">Add to Cart</button>
+        </div>
+
+      </div>
+    </section>
+    <section id="cart">
+      <h2>Your Cart</h2>
+
+      <p id="empty-message">Your cart is empty. Click Add to Cart on any food item.</p>
+
+      <ul id="cart-items"></ul>
+
+      <p class="total">Total Bill: ₹<span id="total">0</span></p>
+
+      <button id="clear-button" onclick="clearCart()">Clear Cart</button>
+    </section>
+
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
